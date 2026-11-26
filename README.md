@@ -1,6 +1,6 @@
 # Jesús Iván Lemus Cervantes
 
-DevOps at EPAM Systems with 6 years of experience in IT.  
+Site Reliability Engineer at Spin with 6 years of experience in IT.  
 Focused on:
 
 - Automation  
